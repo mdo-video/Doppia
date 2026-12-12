@@ -168,3 +168,7 @@ Android Studio (JDK 17) oppure GitHub: `.github/workflows/build.yml` produce l'A
 
 ## Da fare dopo la prova
 REC/STOP, layout sovrapposto, camera non Sony come flusso di rete, capienza scheda residua.
+
+## Novita' 1.19 — MDO Fluid
+- Barra operativa in pannello Fluid, altezza dei comandi 44 dp, sezioni e schede Kelvin uniformate al modulo Native Views condiviso.
+- Restano invariati anteprime, indicatori colore, controlli REC, protezione stop prolungato, PTP, collegamenti camere e firma.

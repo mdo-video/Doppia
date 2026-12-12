@@ -1,5 +1,6 @@
 package com.mdovideo.doppia
 
+import com.mdovideo.fluid.FluidViews
 import android.app.Dialog
 import android.content.ClipData
 import android.content.ContentValues
@@ -1803,10 +1804,12 @@ class MainActivity : AppCompatActivity() {
         val bar = LinearLayout(this)
         bar.orientation = LinearLayout.HORIZONTAL
         bar.gravity = Gravity.CENTER_VERTICAL
+        bar.background = FluidViews.panel(this,Pal.CARD,Pal.BG,Pal.MID,Pal.TEXT,22)
+        bar.setPadding(dp(12),dp(6),dp(12),dp(6))
         val title = TextView(this)
         title.text = "Doppia"
         title.setTextColor(Pal.TEXT)
-        title.textSize = 22f
+        title.textSize = 24f
         title.typeface = Typeface.DEFAULT_BOLD
         bar.addView(title, LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT))
         status = TextView(this)
@@ -2050,7 +2053,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun cLp(left: Int): LinearLayout.LayoutParams {
-        val p = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, dp(38))
+        val p = LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, dp(44))
         p.leftMargin = dp(left)
         return p
     }
@@ -3733,9 +3736,9 @@ class MainActivity : AppCompatActivity() {
         val t = TextView(this)
         t.text = text
         t.setTextColor(Pal.MID)
-        t.textSize = 14f
+        t.textSize = 16f
         t.typeface = Typeface.DEFAULT_BOLD
-        t.setPadding(dp(2), dp(20), 0, dp(8))
+        t.setPadding(dp(2), dp(18), 0, dp(8))
         return t
     }
 

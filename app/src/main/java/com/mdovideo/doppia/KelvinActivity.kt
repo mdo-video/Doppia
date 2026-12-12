@@ -273,7 +273,7 @@ class KelvinActivity : AppCompatActivity() {
     }
 
     private fun card(content: View): LinearLayout = LinearLayout(this).apply {
-        background = roundBg(Pal.CARD, 28, this@KelvinActivity)
+        background = roundBg(Pal.CARD, 24, this@KelvinActivity)
         addView(content, LinearLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT
         ))

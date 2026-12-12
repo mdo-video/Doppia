@@ -1,5 +1,6 @@
 package com.mdovideo.doppia
 
+import com.mdovideo.fluid.FluidViews
 import android.content.Context
 import android.graphics.Color
 import android.graphics.drawable.GradientDrawable
@@ -39,6 +40,7 @@ fun heatColor(h: Float): Int {
 fun lagColor(ms: Int): Int = heatColor((ms - 150f) / 450f)
 
 fun roundBg(color: Int, radiusDp: Int, ctx: Context): GradientDrawable {
+    if(color==Pal.CARD || color==Pal.SURFACE_HIGH) return FluidViews.panel(ctx,color,Pal.BG,Pal.MID,Pal.TEXT,radiusDp.coerceIn(18,28))
     val g = GradientDrawable()
     g.setColor(color)
     g.cornerRadius = ctx.dp(radiusDp).toFloat()
@@ -47,10 +49,7 @@ fun roundBg(color: Int, radiusDp: Int, ctx: Context): GradientDrawable {
 
 /** Riga/scheda Material 3: angoli uniformi da 16 dp (first e last restano per compatibilita'). */
 fun Context.rowBg(first: Boolean, last: Boolean, color: Int): GradientDrawable {
-    val g = GradientDrawable()
-    g.setColor(color)
-    g.cornerRadius = dp(16).toFloat()
-    return g
+    return FluidViews.panel(this,color,Pal.BG,Pal.MID,Pal.TEXT,20)
 }
 
 /** Indirizzi IPv4 locali del tablet (Wi-Fi o hotspot), per sapere quale rete cercare. */
